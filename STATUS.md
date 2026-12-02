@@ -45,3 +45,7 @@ Entries close: 2026-12-03T12:05:00Z (19:05 WIB 3 Dec). Result due 25 Dec. max_pe
 - The Muse usage rows still need attaching: re-bundle with --muse-usage after this subagent run completes, then re-check, then submit.
 
 SIAP SUBMIT — menunggu agen utama (after re-bundle with --muse-usage + re-check).
+
+## SUBMITTED — 2026-12-02 ~23:44 WIB (main agent)
+- Submission 01a237a4-573f-716a-9495-61545f753c61, claim AF-313K4-CMF35-58K7A-A91XW, commit f5554c99f4b9f977644892dedfd497aba3532b5f (local HEAD = remote HEAD; STATUS code commit 8d4ac82f was superseded before submit).
+- Main-agent re-bundle v2 --muse-usage (5-row shared file, 2 rows attached: builder c0eb17df + coordinator 2f7aab7a), sha256 5ab61fa329929f1b, kit check fresh 14/14 (reproduces 71.8%, priced 2 rows, run_record PASS). Stage checked at submit. Blind r1 cutoff 2026-12-02T22:44:44Z.
